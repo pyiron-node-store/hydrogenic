@@ -33,5 +33,5 @@ $$
 The free energy is now given by:
 
 $$
-F = \sum_x\phi u - k_{\mathrm B}T(\phi\log\phi + (1-\phi)\log(1-\phi))
+F = \frac{1}{2}\sum_x\phi u + k_{\mathrm B}T(\phi\log\phi + (1-\phi)\log(1-\phi))
 $$
