@@ -35,3 +35,25 @@ The free energy is now given by:
 $$
 F = \frac{1}{2}\sum_x\phi u + k_{\mathrm B}T(\phi\log\phi + (1-\phi)\log(1-\phi))
 $$
+
+To this, we can also add other energy fields (such as dislocation)
+
+## Time evolution
+
+Fick's law:
+
+$$
+\frac{\partial \phi}{\partial t} + \nabla j = 0
+$$
+
+Flux:
+
+$$
+j = -\frac{D}{k_{\mathrm B}T}\phi(1-\phi)\nabla \mu
+$$
+
+Chemical potential (I will write the rest later...):
+
+$$
+\mu = \frac{\delta F}{\delta \phi} = 
+$$
